@@ -42,5 +42,5 @@ Self-taught technical editor and independent builder with a background in data t
 ## Connect With Me
 
 - [LinkedIn](https://www.linkedin.com/in/josh-edgel)
-- [GitHub](https://github.com/[Zurvonun)]
+- [GitHub](https://github.com/Zurvonun/JoshEdgel.github.io)
 - [Email Me](mailto:Josh_Edgel@yahoo.com)
