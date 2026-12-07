@@ -1,7 +1,7 @@
 # Josh Edgel
 
 **Technical Editor | Wiki Architect | Game Modder**  
-Rexburg, ID (Open to Remote) • [Josh_Edgel@yahoo.com](mailto:Josh_Edgel@yahoo.com)
+Rexburg, ID (Open to Remote)
 
 ---
 
@@ -16,7 +16,7 @@ Self-taught technical editor and independent builder with a background in data t
 - **What I did:** Built and maintain the site as Creator & Sole Administrator—scaling it past 1,000 pages, engineering standardized MediaWiki templates and Lua modules, and creating/cataloging 1,000+ custom digital assets in GIMP.
 - **Link:** [View Wiki](https://bladesandbeasts.fandom.com)
 
-### 2. Game Mods (Magicka & Mark of the Ninja)
+### 2. Game Mods
 - **What it is:** Custom gameplay and visual modifications for PC action-adventure and stealth games.
 - **What I did:** Built and refined custom mods by editing INI configuration files and DDS textures using Notepad++, GIMP, and FinalBIG Editor, debugging through iterative trial-and-error testing.
 - **Link:** [Magicka Mod Discussion](https://steamcommunity.com/app/42910/discussions/0/1368380934264216226/)
@@ -33,9 +33,9 @@ Self-taught technical editor and independent builder with a background in data t
 
 - **Scripting & Configuration:** Lua (MediaWiki modules), INI configuration editing, and iterative debugging/QA testing
 - **Wiki & Knowledge Systems:** MediaWiki architecture, custom templates, formatting standards, structured documentation, and long-form text translation
-- **Graphics & Game Asset Workflows:** GIMP (texture editing and 1,000+ custom assets), DDS texture files, FinalBIG Editor, and game file modification
+- **Graphics & Game Asset Workflows:** GIMP (texture editing and assets), DDS texture files, FinalBIG Editor, and game file modification
 - **Data & Productivity Tools:** Microsoft Excel (advanced data tracking and audit logs) and Microsoft Office Suite
-- **Languages:** English, Mandarin Chinese (Intermediate), Hebrew (Intermediate, including written translation), and American Sign Language (Intermediate)
+- **Languages:** English, Mandarin Chinese (Intermediate), Hebrew (Intermediate, including written translation), and American Sign Language (Intermediate), Esperanto (fluent). 
 
 ---
 
