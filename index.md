@@ -19,12 +19,13 @@ Self-taught technical editor and independent builder with a background in data t
 ### 2. Game Mods (Magicka & Mark of the Ninja)
 - **What it is:** Custom gameplay and visual modifications for PC action-adventure and stealth games.
 - **What I did:** Built and refined custom mods by editing INI configuration files and DDS textures using Notepad++, GIMP, and FinalBIG Editor, debugging through iterative trial-and-error testing.
-- **Link:** [View Repositories](https://github.com/YOUR-USERNAME)
+- **Link:** [View Repositories](https://steamcommunity.com/app/42910/discussions/0/1368380934264216226/)
+- **link:** [place holder](https://steamcommunity.com/id/Rhevnis/myworkshopfiles/)
 
 ### 3. Sacred Things Wiki
 - **What it is:** A comparative religious text archive featuring parallel translations and source-faithful transcriptions.
 - **What I did:** Created and maintained the wiki, applying intermediate Hebrew study to transcribe and translate long-form texts beginning with parallel English and Hebrew editions of the Old Testament.
-- **Link:** [View Project](https://example.com)
+- **Link:** [View Project](https://www.sacredthings.org/)
 
 ---
 
